@@ -33,7 +33,7 @@
 - [C04 第四章 管辖](courses/C04.txt) · [专题讲解　并案与级别管辖的吸收](https://073765.github.io/law-ai-teacher/#lab-C04)
 - [C05 第五章 回避](courses/C05.txt) · [专题讲解　制度中立与实际偏私](https://073765.github.io/law-ai-teacher/#lab-C05)
 - [C06 第六章 辩护与代理](courses/C06.txt) · [专题讲解　值班律师的功能与诉讼身份](https://073765.github.io/law-ai-teacher/#lab-C06)
-- [C07 第七章 证据与证明](courses/C07.txt) · [专题讲解　严格证明、自由证明与非法供述](https://073765.github.io/law-ai-teacher/#lab-C07)
+- [C07 第七章 证据与证明](courses/C07.txt) · [专题讲解　一份盖章说明的证明限度](https://073765.github.io/law-ai-teacher/#lab-C07)
 - [C08 第八章 强制措施](courses/C08.txt) · [专题讲解　逮捕之后的动态必要性审查](https://073765.github.io/law-ai-teacher/#lab-C08)
 - [C09 第九章 附带民事诉讼](courses/C09.txt) · [专题讲解　追缴、退赔与附带民事赔偿](https://073765.github.io/law-ai-teacher/#lab-C09)
 - [C10 第十章 期间与送达](courses/C10.txt) · [专题讲解　期间计算与迟延救济](https://073765.github.io/law-ai-teacher/#lab-C10)
