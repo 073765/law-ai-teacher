@@ -1,5 +1,7 @@
 # 法学私教
 
+法学本科专业课研习。每章附一道论证题，先独立作答，再看争点、规范或理论依据、论证过程、反方回应与结论。可直接试做[证据能力与证明力](https://073765.github.io/law-ai-teacher/#C07)、[区分原则与无因性](https://073765.github.io/law-ai-teacher/#P04)、[商事留置的边界](https://073765.github.io/law-ai-teacher/#P07)。五分自查仅作练习参考。模型有时会漏掉例外、误记首答，或把自己补充的理由当作学生原话。核对时以讲义、教材和官方规范为准。
+
 [打开手机学习目录](https://073765.github.io/law-ai-teacher/) · [刑诉全科 TXT](https://raw.githubusercontent.com/073765/law-ai-teacher/main/mobile/criminal.txt) · [物权全科 TXT](https://raw.githubusercontent.com/073765/law-ai-teacher/main/mobile/property.txt)
 
 **先试一题。** 摄影社丢了一台相机。小禾提着相机包走出大门，后来检察院提起公诉。同学说她已经有罪了。你会怎样回答？这是虚构教学情境。
@@ -17,6 +19,10 @@
 [技能入口](SKILL.md)适用于能读取相对路径的 Agent，安装时保留 courses 文件夹。手机 App 对自制技能、跨任务记忆及链接抓取的支持可能因版本和账号而不同。参考[手机附件](https://www.codebuddy.cn/docs/workbuddyapp/features/Attachments-and-Skills)、[任务历史](https://www.codebuddy.cn/docs/workbuddyapp/features/Sidebar)和[记忆设置](https://www.codebuddy.cn/docs/workbuddyapp/Settings)。
 
 ## 课程范围
+
+每节都有原创精讲。先看案例，选“先看讲解”可在答题前分段读原理、推理与辨析。也可以先独立判断，答完再读。做完变式后试着复述，展开核对要点。每节标有教材节首和一个相关术语所在的延伸阅读页。分析和例子为教学演绎，页码供翻书查证。
+
+试读[程序为什么有独立价值](https://073765.github.io/law-ai-teacher/#C01.1)、[多条间接证据如何相互印证](https://073765.github.io/law-ai-teacher/#C07.4)、[房屋买卖与物权行为理论](https://073765.github.io/law-ai-teacher/#P04.3)。
 
 - 刑诉 85 节，含绪论和 24 章。教材为《刑事诉讼法学》编写组《刑事诉讼法学》第四版。
 - 物权 34 节，覆盖 8 章。教材为刘家安《民法物权》，中国政法大学出版社，2023 年版。第七章目录和正文均将留置权列为第五节，课号保留 P07.5。
